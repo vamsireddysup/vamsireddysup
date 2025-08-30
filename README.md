@@ -32,30 +32,33 @@ Focus: RTL Design, UVM, Formal Verification, DFT, Computer Architecture
 ```
 
 ### Current Missions 🚀
-- PCIe Transaction Layer verification with UVM methodology
+- AXI3 Protocol Verification with SystemVerilog UVM
 - Last-level cache with MESI coherence protocol implementation
 - Formal property verification using Synopsys VC Formal
 - Design-for-Test implementation and analysis
 
 ### Project Vault 🔐
 <details>
-  <summary><b>PCIe Transaction Layer Verification</b></summary>
-  Comprehensive UVM testbench integrating AXI and TL-DLL UVCs with coverage-driven verification for PCIe protocol compliance.
+  <summary><b>AXI3 Protocol Verification with SystemVerilog UVM
+</b></summary>
+  Designed a UVM verification environment and test plan for the AXI3 protocol, including address generation logic for wrap
+bursts and unaligned transfers with correct byte strobe handling. Developed scoreboards and checkers to validate master-
+slave communication using assertion-based verification.
 </details>
 
 <details>
   <summary><b>Last-Level Cache Simulation</b></summary>
-  High-performance 16-way set-associative LLC with MESI protocol and pseudo-LRU replacement policy for advanced multi-core systems.
+  Implemented 16MB, 16-way set associative cache simulation with MESI coherence protocol and pseudo-LRU replacement policy.
 </details>
 
 <details>
   <summary><b>MIPS-lite Pipeline Simulator</b></summary>
-  Advanced 5-stage pipeline simulator with hazard detection algorithms and performance analysis tools for architecture optimization.
+  Developed 5-stage MIPS pipeline simulator in C that models both functional and timing behavior of a pipelined processor architecture.
 </details>
 
 <details>
   <summary><b>I2C Protocol Verification</b></summary>
-  Constraint-based random verification environment for I2C protocol utilizing SystemVerilog and advanced coverage techniques.
+  Developed I2C master-slave verification setup with multi-master support, clock stretching, and repeated START functionality.
 </details>
 
 ### Open To 🙃
