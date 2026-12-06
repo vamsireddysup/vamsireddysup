@@ -1,8 +1,8 @@
 # Hello there, I'm Vamsidhar Reddy Eraganeni
 
 <div align="left">
-  <a href="mailto:vamsireddysup@gmail.com"><img src="https://img.shields.io/badge/Email-vamsireddysup%40gmail.com-red?style=flat-square&logo=gmail" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/vamsidhar-reddy-eraganeni-374168233/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
+  <a href="mailto:vamsi.eraganeni@gmail.com"><img src="https://img.shields.io/badge/Email-vamsi.eraganeni%40gmail.com-red?style=flat-square&logo=gmail" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/vamsireddysup/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
   <a href="https://github.com/vamsireddysup"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github" alt="GitHub"></a>
   <a href="#"><img src="https://img.shields.io/badge/Hardware%20Engineer-Ready%20to%20Innovate-red?style=flat-square" alt="Hardware Engineer"></a>
   <img align="right" src="https://github.com/user-attachments/assets/08fea2d5-20e3-4908-a4bb-0e2329d64974" width="150" alt="Iron Man">
